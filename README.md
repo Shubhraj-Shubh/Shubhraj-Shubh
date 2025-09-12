@@ -12,7 +12,7 @@ Just a curious developer who loves turning ideas into reality (and debugging at 
 Hey there! 👋 I'm Shubhraj, a 3rd-year BS Chemistry student at IIT Kharagpur with a CSE minor.  
 Somewhere between balancing molecules and coding, I got hooked on building cool stuff that actually helps people.  
 
-- 🛠️ Built **SplitMate** (trip expense splitter), **TalkSpace** (video calls + chat), **CrackCourse AI** (AI-powered course generator).  
+- 🛠️**Recent Projects:** **MakeVideo AI Pro** (WhatsApp AI Bot), **CrackCourse AI** (AI Course Generator), **SplitMate** (Expense Splitter), and **TalkSpace** (Video Conferencing).  
 - ⚡ Competitive Programmer: **1728 LeetCode | 1366 Codeforces | 700+ problems solved**.  
 - 🎯 Always learning, always building, always up for a challenge.  
 
@@ -39,6 +39,10 @@ Somewhere between balancing molecules and coding, I got hooked on building cool 
 ---
 
 ## 🚀 Skills & Tools
+
+### 💻 Programming Languages
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
 
 ### 🌐 Frontend
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
@@ -88,7 +92,5 @@ Somewhere between balancing molecules and coding, I got hooked on building cool 
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
 ![Render](https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black)
 
-### 💻 Programming Languages
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
+
 
