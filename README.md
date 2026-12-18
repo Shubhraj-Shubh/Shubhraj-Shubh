@@ -12,7 +12,7 @@ Computer-based test platform for a coaching institute. Built the exam engine (se
 papers, server-side timing, automatic submission), offline answer sync that survives a
 dropped connection, Razorpay payments confirmed by webhook, Markdown question upload with
 Gemini translation to Hindi, and an HLS video pipeline.
-[repo](https://github.com/Shubhraj-Shubh/CrackNCET)
+[CrackNCET repo](https://github.com/Shubhraj-Shubh/CrackNCET)
 
 **TCG Digital** · Software Development Engineer Intern, AI Products · May 2026 – Jul 2026
 Supply-chain control tower agent on LangGraph: three scored recovery plans per KPI breach,
