@@ -1,96 +1,63 @@
-# Hi 👋, I'm Shubhraj Singh Dodiya  
+# Shubhraj Singh Dodiya
 
-### 🎓 3rd-year BS Chemistry + CSE Minor @ IIT Kharagpur  
-💻 Aspiring **Software Development Engineer (SDE)**  
-🏅 **Reliance Foundation Scholar**  
+Final-year B.S. (Hons.) Chemistry with a micro-specialisation in AI and Applications at
+IIT Kharagpur. I build AI applications and the backend systems behind them.
 
----
+Looking for AI engineer and backend roles.
 
-## 📌 About Me  
-Just a curious developer who loves turning ideas into reality (and debugging at 2 AM).  
+## Shipped
 
-Hey there! 👋 I'm Shubhraj, a 3rd-year BS Chemistry student at IIT Kharagpur with a CSE minor.  
-Somewhere between balancing molecules and coding, I got hooked on building cool stuff that actually helps people.  
+**Crack NCET** · Founding Full-Stack Engineer · Aug 2025 – Apr 2026
+Computer-based test platform for a coaching institute. Built the exam engine (sectioned
+papers, server-side timing, automatic submission), offline answer sync that survives a
+dropped connection, Razorpay payments confirmed by webhook, Markdown question upload with
+Gemini translation to Hindi, and an HLS video pipeline.
+[repo](https://github.com/Shubhraj-Shubh/CrackNCET)
 
-- 🛠️**Recent Projects:** **MakeVideo AI Pro** (WhatsApp AI Bot), **CrackCourse AI** (AI Course Generator), **SplitMate** (Expense Splitter), and **TalkSpace** (Video Conferencing).  
-- ⚡ Competitive Programmer: **1728 LeetCode | 1366 Codeforces | 700+ problems solved**.  
-- 🎯 Always learning, always building, always up for a challenge.  
+**TCG Digital** · Software Development Engineer Intern, AI Products · May 2026 – Jul 2026
+Supply-chain control tower agent on LangGraph: three scored recovery plans per KPI breach,
+then one tool call per human approval, with `interrupt_before` gates and a SQLite
+checkpointer over FastMCP tool servers. Separately, a retrieval evaluation harness over the
+SOP and contract documents, scoring recall@k, precision@k and MRR against a labelled set.
+[control tower](https://github.com/Shubhraj-Shubh/Enterprise-AI-Control-Tower) ·
+[research engine](https://github.com/Shubhraj-Shubh/Enterprise-Research-Engine)
 
----
+## Projects
 
-## 🔗 Connect with Me  
+**[TripMate](https://github.com/Shubhraj-Shubh/TripMate)** · AI trip planner and expense
+splitter ([live](https://trip-mate-azure-one.vercel.app))
+Five LangGraph specialists run in parallel and return a draft the user approves or sends
+back. The assistant can only propose ledger changes, never commit them: it has no mutating
+tools, and the write happens after a confirm click. Expenses update a balance matrix, so the
+settlement view nets debts instead of listing every pairwise one.
 
-<a href="mailto:shubhrajput19194@gmail.com">
-  <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-<a href="https://www.linkedin.com/in/shubhraj-shubh" target="_blank">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-<a href="https://github.com/Shubhraj-Shubh" target="_blank">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-<a href="https://shubhraj-portfolio-eosin.vercel.app/" target="_blank">
-  <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white"/>
-</a>
-<a href="https://drive.google.com/file/d/1Kbk6VYunCUUw5q_7wHCwzqLHRwMyS4ms/view?usp=drive_link" target="_blank">
-  <img src="https://img.shields.io/badge/Resume-FFD700?style=for-the-badge&logo=readme&logoColor=black"/>
-</a>  
+**[MockMate AI](https://github.com/Shubhraj-Shubh/MockMate-AI)** · AI mock interviewer
+A LangGraph state machine drives the interview: DSA questions with code run in an isolated
+sandbox, complexity follow-ups, then a CV grilling round against a knowledge graph of the
+candidate's own resume. Every turn is checkpointed, so a reload does not lose the
+transcript.
 
----
+**[Smart Mess](https://github.com/Shubhraj-Shubh/Smart-Mess)** · mess management for Patel
+Hall, IIT Kharagpur ([live](https://smart-mess.netlify.app))
+In daily use: 80,000+ entries and ₹15 lakh+ recorded in stored transactions. Card scanning
+gives one plate per student, which closed proxy meals at large events.
 
-## 🚀 Skills & Tools
+**[Redis-like key-value store](https://github.com/Shubhraj-Shubh/Redis-Like-In-Memory-Key-Value-Store)** ·
+C++17, no third-party libraries
+Single-threaded `poll()` event loop, TLV binary protocol, hash table with progressive
+rehashing, sorted sets on a balanced BST, min-heap for key expiry, and a worker pool for
+large deallocations.
 
-### 💻 Programming Languages
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
+## Stack
 
-### 🌐 Frontend
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![Redux](https://img.shields.io/badge/Redux-764ABC?style=for-the-badge&logo=redux&logoColor=white)
+Python · TypeScript · C++ · SQL
+LangGraph, LangChain, MCP, RAG, LLM evaluation · FastAPI, Node/Express, React/Next.js
+MongoDB, PostgreSQL, Redis · Docker, Vercel
 
-### 🎨 UI & Styling
-![TailwindCSS](https://img.shields.io/badge/TailwindCSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
-![Material UI](https://img.shields.io/badge/MUI-0081CB?style=for-the-badge&logo=mui&logoColor=white)
-![ShadCN/UI](https://img.shields.io/badge/ShadCN%2FUI-000000?style=for-the-badge&logo=shadcnui&logoColor=white)
+## Elsewhere
 
-### ⚙️ Backend
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
+Codeforces Expert, peak 1614 · LeetCode Knight, peak 1968, 600+ solved · Reliance Foundation
+Scholar 2023, top 5,000 of 58,000+ applicants
 
-### 🗄️ Database & ORM
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![Mongoose](https://img.shields.io/badge/Mongoose-880000?style=for-the-badge&logo=mongoose&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Drizzle ORM](https://img.shields.io/badge/Drizzle%20ORM-000000?style=for-the-badge&logo=drizzle&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-003B57?style=for-the-badge&logo=databricks&logoColor=white)
-
-### 🔐 Auth & Security
-![JWT](https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white)
-![Clerk](https://img.shields.io/badge/Clerk-3E3E3E?style=for-the-badge&logo=clerk&logoColor=white)
-![NextAuth](https://img.shields.io/badge/Auth-FF6F61?style=for-the-badge&logo=auth0&logoColor=white)
-
-### 🔗 Real-Time & AI
-![Google Gemini API](https://img.shields.io/badge/Gemini-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white)
-![Replicate](https://img.shields.io/badge/Replicate-000000?style=for-the-badge&logo=replicate&logoColor=white)
-![Minimax](https://img.shields.io/badge/Minimax-4A4A4A?style=for-the-badge)
-![YouTube API](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)
-![WebRTC](https://img.shields.io/badge/WebRTC-333333?style=for-the-badge&logo=webrtc&logoColor=white)
-![Socket.io](https://img.shields.io/badge/Socket.io-010101?style=for-the-badge&logo=socketdotio&logoColor=white)
-![Twilio](https://img.shields.io/badge/Twilio-F22F46?style=for-the-badge&logo=twilio&logoColor=white)
-
-### 📦 DevOps & Tools
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
-![Render](https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black)
-
-
-
+[Portfolio](https://shubhraj-portfolio-eosin.vercel.app) ·
+[LinkedIn](https://www.linkedin.com/in/shubhraj-shubh) · shubhrajput19194@gmail.com
